@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Glow Natural - Best Sellers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    Free Delivery On Orders Over 3000 / Upto 10% Off on Bundles
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">Glow Natural</div>
+
+    <button class="menu-toggle" aria-label="Toggle menu">
+      ☰
+    </button>
+
+   <nav class="main-nav">
+  <a href="index.html" class="nav-link">Home</a>
+ <a href="best-sellers.html" class="nav-link active">Best Sellers</a>
+
+  <a href="gluta.html" class="nav-link">Gluta</a>
+  <a href="bundle-offers.html" class="nav-link">Bundle Offers</a>
+  <a href="cream.html" class="nav-link">Cream</a>
+  <a href="face-wash.html" class="nav-link">Face Wash</a>
+  <a href="body-care.html" class="nav-link">Body Care</a>
+  <a href="serums.html" class="nav-link">Serums</a>
+  <a href="toners.html" class="nav-link">Toners</a>
+</nav>
+
+
+    <div class="header-actions">
+      <button class="header-icon-btn" aria-label="Search">
+        🔍
+      </button>
+      <button class="header-icon-btn" aria-label="Account">
+        👤
+      </button>
+      <button class="header-icon-btn" aria-label="Cart">
+        🛒 <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Top Heading -->
+    <section class="collection-header">
+      <div class="collection-header-inner">
+        <h1>Best Sellers</h1>
+        <p>
+          Glow Natural’s most loved, high-performance skincare essentials — curated in one place.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filters + Products (no sidebar, only top bar) -->
+    <section class="collection-content">
+      <div class="products-full">
+
+        <!-- TOP FILTER BAR -->
+        <div class="filters-top">
+          <span class="filters-label">Filter:</span>
+
+          <!-- Availability dropdown -->
+          <div class="filter-dropdown">
+            <button type="button" class="filter-toggle">
+              Availability ▾
+            </button>
+            <div class="filter-panel">
+              <label class="filter-option">
+                <input type="checkbox" checked> In Stock
+              </label>
+              <label class="filter-option">
+                <input type="checkbox"> Out of Stock
+              </label>
+            </div>
+          </div>
+
+          <!-- Price dropdown -->
+          <div class="filter-dropdown">
+            <button type="button" class="filter-toggle">
+              Price ▾
+            </button>
+            <div class="filter-panel">
+              <p class="filter-note">Price range (Rs.)</p>
+              <div class="filter-price-row">
+                <input type="number" placeholder="From">
+                <input type="number" placeholder="To">
+              </div>
+              <button type="button" class="filter-apply-btn">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SORT ROW -->
+        <div class="sort-row">
+          <span>Showing 6 products</span>
+          <div>
+            <label for="sort">Sort by:</label>
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="best">Best selling</option>
+              <option value="az">Alphabetically, A–Z</option>
+              <option value="za">Alphabetically, Z–A</option>
+              <option value="low-high">Price, low to high</option>
+              <option value="high-low">Price, high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- PRODUCTS GRID -->
+        <div class="product-grid">
+          <div class="product-card">
+            <span class="badge-save">Save 12%</span>
+            <img src="assets/img/toner1.jpg" alt="Hydrating Toner" class="product-img">
+            <h3>Hydrating Toner</h3>
+            <p class="price"><span class="old-price">Rs. 1,900</span> Rs. 1,672</p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 18%</span>
+            <img src="assets/img/product4.jpg"
+                 alt="Night Skincare Routine" class="product-img">
+            <h3>Night Skincare Routine</h3>
+            <p class="price">
+              <span class="old-price">Rs. 3,050</span> Rs. 2,500
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 18%</span>
+            <img src="assets/img/product5.jpg"
+                 alt="Brightening Duo" class="product-img">
+            <h3>Brightening Duo</h3>
+            <p class="price">
+              <span class="old-price">Rs. 3,500</span> Rs. 3,000
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 18%</span>
+            <img src="assets/img/product6.jpg"
+                 alt="Alpha Arbutin Cream" class="product-img">
+            <h3>Alpha Arbutin Cream</h3>
+            <p class="price">
+              <span class="old-price">Rs. 1,850</span> Rs. 1,499
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 12%</span>
+            <img src="assets/img/product7.jpg"
+                 alt="Vitamin C Brightening Serum" class="product-img">
+            <h3>Vitamin C Brightening Serum</h3>
+            <p class="price">
+              <span class="old-price">Rs. 2,200</span> Rs. 1,940
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 10%</span>
+            <img src="assets/img/product8.jpg"
+                 alt="Glow Natural Cleanser" class="product-img">
+            <h3>Glow Natural Cleanser</h3>
+            <p class="price">
+              <span class="old-price">Rs. 1,350</span> Rs. 1,199
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <span class="badge-save">Save 14%</span>
+            <img src="assets/img/product9.jpg"
+                 alt="Hydrating Glow Moisturizer" class="product-img">
+            <h3>Hydrating Glow Moisturizer</h3>
+            <p class="price">
+              <span class="old-price">Rs. 1,800</span> Rs. 1,549
+            </p>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+          <div class="bundles-inner">
+        
+
+        <div class="bundles-products">
+          <div class="bundle-card">
+            <span class="badge-save">Save 15%</span>
+            <img src="assets/img/bundle1.jpg" alt="Night Skincare Routine" class="bundle-img">
+
+            <h3>Night Skincare Routine</h3>
+            <p class="price">
+              <span class="old-price">Rs. 4,200</span> Rs. 3,500
+            </p>
+            <p class="save-tag">Save 15%</p>
+          </div>
+         
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-socials">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+      </div>
+
+      <div class="footer-payments">
+        <p>Payment methods</p>
+        <div class="payment-icons">
+          <span class="payment-pill">Visa</span>
+          <span class="payment-pill">Mastercard</span>
+          <span class="payment-pill">Cash on Delivery</span>
+          <span class="payment-pill">Bank Transfer</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Refund policy</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Contact information</a>
+      </div>
+
+      <div class="footer-copy">
+        © 2025, Glow Natural
+      </div>
+
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTopBtn">↑</button>
+
+  <a href="https://wa.me/923001112233" class="whatsapp-float" target="_blank">
+    Whatsapp
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
